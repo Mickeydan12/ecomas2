@@ -1,0 +1,651 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ECOMAS — Premium Fresh Groceries</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Outfit:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <div class="topbar">
+      🚚 Free delivery on orders over <span>₦15,000</span> &nbsp;·&nbsp; First
+      order? Use code <span>FRESH10</span> for 10% off
+    </div>
+
+    <header>
+      <nav>
+        <div class="nav-left">
+          <a href="#shop">Shop</a>
+          <a href="#about">Our Story</a>
+          <a href="#reviews">Reviews</a>
+        </div>
+        <a href="#" class="nav-logo">ECO<em>MAS</em></a>
+        <div class="nav-right">
+          <button class="nav-icon-btn" title="Search">
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="11" cy="11" r="8" />
+              <line x1="21" y1="21" x2="16.65" y2="16.65" />
+            </svg>
+          </button>
+          <button class="nav-icon-btn" id="cartBtn" title="Basket">
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
+              <line x1="3" y1="6" x2="21" y2="6" />
+              <path d="M16 10a4 4 0 0 1-8 0" />
+            </svg>
+            <span class="cart-badge" id="cartBadge">0</span>
+          </button>
+          <a href="#shop" class="btn-cta-sm">Order Now</a>
+        </div>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-content">
+        <div class="hero-eyebrow">
+          <span class="label">Farm to Doorstep</span>
+        </div>
+        <h1 class="hero-title">
+          The Freshest<br />
+          <em>Groceries,</em>
+          <span class="line2">Delivered.</span>
+        </h1>
+        <p class="hero-body">
+          Premium produce sourced directly from certified Nigerian farms and
+          trusted importers — arriving at your door within 24 hours of harvest.
+        </p>
+        <div class="hero-actions">
+          <a href="#shop" class="btn-primary">
+            <svg
+              width="15"
+              height="15"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
+              <line x1="3" y1="6" x2="21" y2="6" />
+              <path d="M16 10a4 4 0 0 1-8 0" />
+            </svg>
+            Shop Fresh
+          </a>
+          <a href="#about" class="btn-secondary">Our Farms Story →</a>
+        </div>
+        <div class="hero-metrics">
+          <div>
+            <div class="metric-val">500+</div>
+            <div class="metric-label">Products</div>
+          </div>
+          <div>
+            <div class="metric-val">24h</div>
+            <div class="metric-label">Farm to Door</div>
+          </div>
+          <div>
+            <div class="metric-val">4.9★</div>
+            <div class="metric-label">Rating</div>
+          </div>
+          <div>
+            <div class="metric-val">12K+</div>
+            <div class="metric-label">Customers</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-mosaic">
+          <div class="mosaic-cell"><span>🥦</span></div>
+          <div class="mosaic-cell"><span>🍎</span></div>
+          <div class="mosaic-cell"><span>🍋</span></div>
+          <div class="mosaic-cell"><span>🥕</span></div>
+        </div>
+        <div class="hero-floating-card">
+          <div class="hfc-icon">🌿</div>
+          <div>
+            <div class="hfc-title">100% Certified Organic</div>
+            <div class="hfc-sub">Verified by NorCert Nigeria</div>
+          </div>
+        </div>
+        <div class="hero-trust-pill">✦ Next-Day Delivery</div>
+      </div>
+    </section>
+
+    <!-- BENEFITS BAR -->
+    <div class="benefits-bar">
+      <div class="benefits-inner">
+        <div class="benefit-item">
+          <span class="benefit-icon">🌾</span>
+          <div>
+            <div class="benefit-title">Farm Direct</div>
+            <div class="benefit-sub">Sourced within 48h of harvest</div>
+          </div>
+        </div>
+        <div class="benefit-item">
+          <span class="benefit-icon">❄️</span>
+          <div>
+            <div class="benefit-title">Cold-Chain Delivery</div>
+            <div class="benefit-sub">Maintained farm to door</div>
+          </div>
+        </div>
+        <div class="benefit-item">
+          <span class="benefit-icon">↩️</span>
+          <div>
+            <div class="benefit-title">Freshness Guarantee</div>
+            <div class="benefit-sub">Full refund if not satisfied</div>
+          </div>
+        </div>
+        <div class="benefit-item">
+          <span class="benefit-icon">💬</span>
+          <div>
+            <div class="benefit-title">24/7 Support</div>
+            <div class="benefit-sub">Real humans, real answers</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CATEGORIES -->
+    <section class="section categories-section" id="categories">
+      <div class="container">
+        <div class="section-header sr">
+          <span class="label">Browse</span>
+          <h2 class="section-title">Shop by <em>Category</em></h2>
+        </div>
+        <div class="categories-grid sr">
+          <a href="#" class="cat-card"
+            ><span class="cat-emoji">🥬</span>
+            <div class="cat-name">Vegetables</div>
+            <div class="cat-count">148 items</div></a
+          >
+          <a href="#" class="cat-card"
+            ><span class="cat-emoji">🍎</span>
+            <div class="cat-name">Fruits</div>
+            <div class="cat-count">92 items</div></a
+          >
+          <a href="#" class="cat-card"
+            ><span class="cat-emoji">🥛</span>
+            <div class="cat-name">Dairy & Eggs</div>
+            <div class="cat-count">64 items</div></a
+          >
+          <a href="#" class="cat-card"
+            ><span class="cat-emoji">🍞</span>
+            <div class="cat-name">Bakery</div>
+            <div class="cat-count">38 items</div></a
+          >
+          <a href="#" class="cat-card"
+            ><span class="cat-emoji">🫙</span>
+            <div class="cat-name">Pantry</div>
+            <div class="cat-count">176 items</div></a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section class="section products-section" id="shop">
+      <div class="container">
+        <div class="products-header sr">
+          <div>
+            <span class="label">Handpicked</span>
+            <h2 class="section-title">Fresh <em>Picks</em></h2>
+          </div>
+          <div
+            style="
+              display: flex;
+              flex-direction: column;
+              align-items: flex-end;
+              gap: 0.75rem;
+            "
+          >
+            <a href="#" class="view-all">View all products →</a>
+            <div class="filter-row">
+              <button class="filter-pill active" onclick="setFilter(this)">
+                All
+              </button>
+              <button class="filter-pill" onclick="setFilter(this)">
+                Produce
+              </button>
+              <button class="filter-pill" onclick="setFilter(this)">
+                Dairy
+              </button>
+              <button class="filter-pill" onclick="setFilter(this)">
+                Pantry
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="products-grid sr">
+          <div class="product-card">
+            <div class="p-img">
+              <span class="p-img-emoji">🥦</span
+              ><span class="p-badge badge-organic">Organic</span
+              ><button class="p-wishlist">♡</button>
+            </div>
+            <div class="p-body">
+              <div class="p-cat">Vegetables</div>
+              <div class="p-name">Broccoli Crown</div>
+              <div class="p-origin">Plateau State Farms</div>
+              <div class="p-footer">
+                <div>
+                  <div class="p-price">₦1,200</div>
+                  <div class="p-unit">per kg</div>
+                </div>
+                <button class="add-to-cart" onclick="addItem(this)">+</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="p-img">
+              <span class="p-img-emoji">🍎</span
+              ><span class="p-badge badge-new">New</span
+              ><button class="p-wishlist">♡</button>
+            </div>
+            <div class="p-body">
+              <div class="p-cat">Fruits</div>
+              <div class="p-name">Red Gala Apples</div>
+              <div class="p-origin">Imported · South Africa</div>
+              <div class="p-footer">
+                <div>
+                  <div class="p-price">₦2,800</div>
+                  <div class="p-unit">6-pack</div>
+                </div>
+                <button class="add-to-cart" onclick="addItem(this)">+</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="p-img">
+              <span class="p-img-emoji">🥛</span
+              ><button class="p-wishlist">♡</button>
+            </div>
+            <div class="p-body">
+              <div class="p-cat">Dairy</div>
+              <div class="p-name">Full Cream Milk</div>
+              <div class="p-origin">FanMilk · Nigeria</div>
+              <div class="p-footer">
+                <div>
+                  <div class="p-price">₦950</div>
+                  <div class="p-unit">per litre</div>
+                </div>
+                <button class="add-to-cart" onclick="addItem(this)">+</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="p-img">
+              <span class="p-img-emoji">🍋</span
+              ><span class="p-badge badge-sale">Sale</span
+              ><button class="p-wishlist">♡</button>
+            </div>
+            <div class="p-body">
+              <div class="p-cat">Fruits</div>
+              <div class="p-name">Juicy Lemons</div>
+              <div class="p-origin">Local Farms · Ogun</div>
+              <div class="p-footer">
+                <div>
+                  <div class="p-price">₦600</div>
+                  <div class="p-unit">5 pieces</div>
+                </div>
+                <button class="add-to-cart" onclick="addItem(this)">+</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="p-img">
+              <span class="p-img-emoji">🫒</span
+              ><button class="p-wishlist">♡</button>
+            </div>
+            <div class="p-body">
+              <div class="p-cat">Pantry</div>
+              <div class="p-name">Extra Virgin Olive Oil</div>
+              <div class="p-origin">Imported · Greece</div>
+              <div class="p-footer">
+                <div>
+                  <div class="p-price">₦7,500</div>
+                  <div class="p-unit">500 ml</div>
+                </div>
+                <button class="add-to-cart" onclick="addItem(this)">+</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="p-img">
+              <span class="p-img-emoji">🥕</span
+              ><span class="p-badge badge-organic">Organic</span
+              ><button class="p-wishlist">♡</button>
+            </div>
+            <div class="p-body">
+              <div class="p-cat">Vegetables</div>
+              <div class="p-name">Garden Carrots</div>
+              <div class="p-origin">Jos Farms · Plateau</div>
+              <div class="p-footer">
+                <div>
+                  <div class="p-price">₦800</div>
+                  <div class="p-unit">per kg</div>
+                </div>
+                <button class="add-to-cart" onclick="addItem(this)">+</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="p-img">
+              <span class="p-img-emoji">🍯</span
+              ><button class="p-wishlist">♡</button>
+            </div>
+            <div class="p-body">
+              <div class="p-cat">Pantry</div>
+              <div class="p-name">Raw Wildflower Honey</div>
+              <div class="p-origin">Benue State Apiaries</div>
+              <div class="p-footer">
+                <div>
+                  <div class="p-price">₦4,200</div>
+                  <div class="p-unit">500 g</div>
+                </div>
+                <button class="add-to-cart" onclick="addItem(this)">+</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="p-img">
+              <span class="p-img-emoji">🫐</span
+              ><span class="p-badge badge-new">New</span
+              ><button class="p-wishlist">♡</button>
+            </div>
+            <div class="p-body">
+              <div class="p-cat">Fruits</div>
+              <div class="p-name">Fresh Blueberries</div>
+              <div class="p-origin">Imported · Kenya</div>
+              <div class="p-footer">
+                <div>
+                  <div class="p-price">₦3,600</div>
+                  <div class="p-unit">per punnet</div>
+                </div>
+                <button class="add-to-cart" onclick="addItem(this)">+</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROMO BANNERS -->
+    <section class="section-sm promo-section">
+      <div class="container">
+        <div class="promo-grid sr">
+          <a href="#" class="promo-card promo-card-a">
+            <div class="promo-bg-emoji">🌿</div>
+            <div class="promo-eyebrow">Weekly Box</div>
+            <h3 class="promo-title">
+              Organic Veg Box<br /><em>Subscription</em>
+            </h3>
+            <p class="promo-sub">
+              Hand-picked seasonal vegetables delivered every week. Pause or
+              cancel anytime.
+            </p>
+            <span class="promo-cta">From ₦8,500 / week →</span>
+          </a>
+          <a href="#" class="promo-card promo-card-b">
+            <div class="promo-bg-emoji">🍯</div>
+            <div class="promo-eyebrow">Limited Offer</div>
+            <h3 class="promo-title">Artisan Pantry<br /><em>Essentials</em></h3>
+            <p class="promo-sub">
+              Curated honey, oils, and grains from our top producers. While
+              stocks last.
+            </p>
+            <span class="promo-cta">Shop the Collection →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-visual sr">
+            <div class="about-photo">🌾</div>
+            <div class="about-year-tag">Est. 2020</div>
+            <div class="about-stat-pill">
+              <div class="asp-num">200+</div>
+              <div class="asp-label">Partner Farms in Nigeria</div>
+            </div>
+          </div>
+          <div class="sr">
+            <span class="label">Our Story</span>
+            <h2 class="about-title">We Believe in<br /><em>Honest</em> Food</h2>
+            <p class="about-body">
+              ECOMAS was built on one belief — that everyone deserves access to
+              clean, fresh, and fairly priced food. We cut out the middlemen and
+              built direct relationships with farmers, so the produce you
+              receive is always fresher, and your money goes further.
+            </p>
+            <div class="pillars">
+              <div class="pillar">
+                <div class="pillar-icon-wrap">🌱</div>
+                <div>
+                  <div class="pillar-title">Local First</div>
+                  <div class="pillar-text">
+                    Over 80% of our produce is sourced from Nigerian farms,
+                    supporting local growers and lowering our carbon footprint.
+                  </div>
+                </div>
+              </div>
+              <div class="pillar">
+                <div class="pillar-icon-wrap">🔍</div>
+                <div>
+                  <div class="pillar-title">Uncompromising Quality</div>
+                  <div class="pillar-text">
+                    Every product is inspected at the farm and again before
+                    dispatch. If it doesn't meet our standard, it doesn't ship.
+                  </div>
+                </div>
+              </div>
+              <div class="pillar">
+                <div class="pillar-icon-wrap">🤝</div>
+                <div>
+                  <div class="pillar-title">Community Rooted</div>
+                  <div class="pillar-text">
+                    A portion of every sale funds the ECOMAS Farm Fund — helping
+                    smallholder farmers scale sustainably.
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="about-actions">
+              <a href="#shop" class="btn-primary">Shop the Farm</a>
+              <a href="#" class="btn-secondary">Meet our farmers →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="section reviews-section" id="reviews">
+      <div class="container">
+        <div class="reviews-header sr">
+          <div>
+            <span class="label">Testimonials</span>
+            <h2 class="section-title">Loved by <em>Thousands</em></h2>
+            <div class="reviews-meta">
+              <strong>4.9 out of 5</strong> · Based on 12,400 verified reviews
+            </div>
+            <div class="overall-rating">
+              <span class="star-fill">★★★★★</span>
+            </div>
+          </div>
+          <a href="#" class="view-all">Read all reviews →</a>
+        </div>
+        <div class="reviews-grid sr">
+          <div class="review-card">
+            <div class="rc-stars">★★★★★</div>
+            <p class="rc-text">
+              "The broccoli arrived so fresh I thought I'd picked it myself.
+              ECOMAS has completely changed how my family eats. We subscribe
+              every week now and haven't looked back."
+            </p>
+            <div class="rc-reviewer">
+              <div class="rc-avatar">C</div>
+              <div>
+                <div class="rc-name">Chidinma Obi</div>
+                <div class="rc-loc">Port Harcourt, Rivers State</div>
+              </div>
+            </div>
+          </div>
+          <div class="review-card">
+            <div class="rc-stars">★★★★★</div>
+            <p class="rc-text">
+              "Ordered at night, delivered by 8am — everything was cold, fresh,
+              and beautifully packed. The raw honey is out of this world. I've
+              bought four jars already this month."
+            </p>
+            <div class="rc-reviewer">
+              <div class="rc-avatar">T</div>
+              <div>
+                <div class="rc-name">Tunde Adeyemi</div>
+                <div class="rc-loc">Lagos Island, Lagos</div>
+              </div>
+            </div>
+          </div>
+          <div class="review-card">
+            <div class="rc-stars">★★★★★</div>
+            <p class="rc-text">
+              "As a nutritionist I'm very particular about sourcing. ECOMAS is
+              the only grocery delivery I trust without hesitation. The farm
+              origin detail on every product is brilliant."
+            </p>
+            <div class="rc-reviewer">
+              <div class="rc-avatar">A</div>
+              <div>
+                <div class="rc-name">Dr. Amara Nwosu</div>
+                <div class="rc-loc">Abuja, FCT</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter-section">
+      <div class="newsletter-inner">
+        <div class="sr">
+          <span class="label nl-label">Stay Fresh</span>
+          <h2 class="nl-title">Get Exclusive<br /><em>Deals</em> First</h2>
+          <p class="nl-sub">
+            Join 50,000+ subscribers. Be first to hear about seasonal arrivals,
+            flash sales, and weekly box discounts. No spam, ever.
+          </p>
+        </div>
+        <div class="sr">
+          <div class="nl-form">
+            <input
+              type="email"
+              class="nl-input"
+              placeholder="Enter your email address"
+            />
+            <button class="nl-submit" onclick="handleSubscribe(this)">
+              Subscribe
+            </button>
+          </div>
+          <p class="nl-note">
+            By subscribing you agree to our Privacy Policy. Unsubscribe at any
+            time.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="footer-main">
+        <div>
+          <div class="f-brand-name">ECO<em>MAS</em></div>
+          <p class="f-tagline">
+            Premium fresh groceries delivered from trusted Nigerian farms and
+            importers to your door.
+          </p>
+          <div class="f-socials">
+            <a href="#" class="f-social">𝕏</a>
+            <a href="#" class="f-social">in</a>
+            <a href="#" class="f-social">f</a>
+            <a href="#" class="f-social">▶</a>
+          </div>
+        </div>
+        <div>
+          <div class="f-col-title">Shop</div>
+          <ul class="f-links">
+            <li><a href="#">Fresh Produce</a></li>
+            <li><a href="#">Dairy & Eggs</a></li>
+            <li><a href="#">Pantry Staples</a></li>
+            <li><a href="#">Drinks & Juices</a></li>
+            <li><a href="#">Weekly Boxes</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="f-col-title">Company</div>
+          <ul class="f-links">
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Our Farmers</a></li>
+            <li><a href="#">Sustainability</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Blog</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="f-col-title">Help</div>
+          <ul class="f-links">
+            <li><a href="#">Help Centre</a></li>
+            <li><a href="#">Track Order</a></li>
+            <li><a href="#">Returns Policy</a></li>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">FAQs</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="f-copy"
+          >© 2026 ECOMAS Ltd. Port Harcourt, Rivers State, Nigeria. RC
+          1234567.</span
+        >
+        <div class="f-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
